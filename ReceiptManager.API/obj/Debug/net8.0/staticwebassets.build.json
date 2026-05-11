@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "lNYtFvFkWL6wdTTKpSjMpyGCnxBbjNcrBZcQ4ey7NCo=",
+  "Source": "ReceiptManager.API",
+  "BasePath": "_content/ReceiptManager.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

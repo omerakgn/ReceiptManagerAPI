@@ -1,0 +1,17 @@
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\bin\Debug\net8.0\ReceiptManager.Business.deps.json
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\bin\Debug\net8.0\ReceiptManager.Business.dll
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\bin\Debug\net8.0\ReceiptManager.Business.pdb
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\bin\Debug\net8.0\ReceiptManager.Domain.dll
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\bin\Debug\net8.0\ReceiptManager.Repository.dll
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\bin\Debug\net8.0\ReceiptManager.Repository.pdb
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\bin\Debug\net8.0\ReceiptManager.Domain.pdb
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptManager.Business.csproj.AssemblyReference.cache
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptManager.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptManager.Business.AssemblyInfoInputs.cache
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptManager.Business.AssemblyInfo.cs
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptManager.Business.csproj.CoreCompileInputs.cache
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptM.23591F1A.Up2Date
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptManager.Business.dll
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\refint\ReceiptManager.Business.dll
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ReceiptManager.Business.pdb
+C:\Users\Omer\Projects\ReceiptManager\ReceiptManager.Business\obj\Debug\net8.0\ref\ReceiptManager.Business.dll
